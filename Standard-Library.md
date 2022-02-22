@@ -2,7 +2,7 @@
 
 Still a work in progress, some functions might not be implemented/tested.
 
-## Numbers
+## Numbers
 
 * `+ : (number...) -> number` computes the addition of the arguments;
 * `- : (number...) -> number` subtracts the arguments from the first element;
